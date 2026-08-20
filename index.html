@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spesial Untuk Hari Lahirmu ❤️</title>
+    
+    <!-- MEMANGGIL FILE CSS KAMU -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- PEMUTAR MUSIK LATAR -->
+    <audio id="bgMusic" loop>
+        <source src="https://mixkit.co" type="audio/mpeg">
+    </audio>
+
+    <!-- LAYAR KUNCI AWAL -->
+    <div id="gatekeeper">
+        <div class="gate-box">
+            <h2>Ketik nama kamu sayangggg ❤️</h2>
+            <input type="text" id="nameInput" placeholder="Contoh: Keyya" autocomplete="off">
+            <button onclick="checkAccess()">Masuk Siniii ✨</button>
+        </div>
+    </div>
+
+    <!-- WADAH UTAMA KONTEN -->
+    <div class="container" id="mainContainer">
+        <div class="avatar-area">
+            <div class="avatar-placeholder">💝</div>
+        </div>
+        
+        <h1 id="dynamicTitle">Selamat Ulang Tahun Sayangg! 🎉</h1>
+        <p class="sub-text" id="dynamicSub">Hari ini sangat istimewa karena hari ini adalah hari kelahiranmu di bumi.</p>
+        
+        <button class="action-btn" id="triggerBtn" onclick="openLetter()">Lihat Surat Untukmu 💌</button>
+
+        <!-- Wadah Surat Rahasia -->
+        <div class="letter-box" id="secretLetter">
+            <div class="letter-content">
+                <div id="typing-text"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- MEMANGGIL FILE JAVASCRIPT KAMU -->
+    <script src="script.js"></script>
+</body>
+</html>
