@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spesial Untuk Hari Lahirmu ❤️</title>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <audio id="bgMusic" loop>
+        <source src="https://mixkit.co" type="audio/mpeg">
+    </audio>
+
+    <div id="gatekeeper">
+        <div class="gate-box">
+            <h2>Ketik nama kamu sayangggg ❤️</h2>
+            <input type="text" id="nameInput" placeholder="Contoh: Keyya" autocomplete="off">
+            <button onclick="checkAccess()">Masuk Siniii ✨</button>
+        </div>
+    </div>
+
+    <div class="container" id="mainContainer">
+        <div class="avatar-area">
+            <div class="avatar-placeholder">💝</div>
+        </div>
+        
+        <h1 id="dynamicTitle">Selamat Ulang Tahun Sayangg! 🎉</h1>
+        <p class="sub-text" id="dynamicSub">Hari ini sangat istimewa karena hari ini adalah hari kelahiranmu di bumi.</p>
+        
+        <button class="action-btn" id="triggerBtn" onclick="openLetter()">Lihat Surat Untukmu 💌</button>
+
+        <div class="letter-box" id="secretLetter">
+            <div class="letter-content">
+                <div id="typing-text"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
